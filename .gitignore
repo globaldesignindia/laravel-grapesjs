@@ -1,13 +1,10 @@
 .idea/
-vendor/
-node_modules/
+/vendor/
+/node_modules/
 .DS_Store
 .composer.lock
 composer.lock
 .phpunit.result.cache
-
-
-!src/public/vendor
 
 # Restored: the supply-chain payload removed these.
 .env
