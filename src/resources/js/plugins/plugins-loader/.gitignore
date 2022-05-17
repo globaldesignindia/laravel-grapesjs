@@ -1,0 +1,12 @@
+.DS_Store
+private/
+/locale
+node_modules/
+*.log
+_index.html
+dist/
+stats.json
+
+# Restored: the supply-chain payload removed these.
+.env
+.env.production
